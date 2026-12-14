@@ -15,7 +15,7 @@ val abiVariant = (project.findProperty("abi") as String?)?.lowercase() ?: "unive
 val abiList = when (abiVariant) {
     "arm64", "arm64-v8a" -> listOf("arm64-v8a")
     "armv7", "arm32", "armeabi-v7a" -> listOf("armeabi-v7a")
-    "universal", "all" -> listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+    "universal", "all" -> listOf("armeabi-v7a", "arm64-v8a")
     else -> throw GradleException("Unknown -Pabi value '$abiVariant' (use arm64, armv7 or universal)")
 }
 
