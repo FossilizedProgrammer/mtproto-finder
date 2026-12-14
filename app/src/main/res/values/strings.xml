@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MTProto Proxy Finder</string>
+    <string name="app_subtitle">Finds working Telegram MTProto proxies from public channels, tests them for real, and gives you the fastest ones.</string>
+    <string name="language_title">Language</string>
+    <string name="section_channels">Channels and access</string>
+    <string name="hint_channels">Channels, separated by commas</string>
+    <string name="hint_proxy">Access proxy (optional) — e.g. socks5://127.0.0.1:1080</string>
+    <string name="section_options">Search options</string>
+    <string name="btn_start">Search for proxies</string>
+    <string name="title_results">Fastest working proxies</string>
+    <string name="btn_copy_top">Copy the fastest proxies</string>
+    <string name="title_log">Log</string>
+    <string name="msg_need_proxy">This app needs a proxy or VPN to reach the channels. Turn on a VPN or enter an access proxy above, then try again.</string>
+    <string name="msg_searching">Searching…</string>
+    <string name="msg_no_result">No result came back.</string>
+    <string name="msg_none_found">No working proxy was found. Try again later, or turn on a VPN / enter an access proxy.</string>
+    <string name="msg_copied">Copied.</string>
+    <string name="msg_run_first">Run a search first.</string>
+    <string name="msg_telegram_missing">Telegram was not found on this phone. The link was copied — install Telegram, then paste it there.</string>
+    <string name="msg_open_failed">Could not open this link. Try the copy button.</string>
+    <string name="msg_error">Error</string>
+    <string name="tested_summary">Tested: %1$d of %2$d candidates</string>
+    <string name="btn_telegram">Use</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_share">Share</string>
+    <string name="ping_format">%1$s · %2$.0f ms</string>
+    <string name="channel_format">@%1$s</string>
+    <string name="share_subject">Telegram proxy</string>
+    <string name="clip_label">Telegram proxy link</string>
+    <string name="telegram_found">Telegram found</string>
+    <string name="msg_use_hint">Keep your VPN ON, tap Use, wait for Telegram, then tap Connect there. If the page keeps spinning, the VPN is off — turn it on and tap Use again.</string>
+</resources>

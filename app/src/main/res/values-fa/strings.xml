@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">یابنده پروکسی تلگرام</string>
+    <string name="app_subtitle">پروکسی‌های کارکرده MTProto تلگرام را از کانال‌های عمومی پیدا می‌کند، واقعاً تستشان می‌کند و سریع‌ترین‌ها را به شما می‌دهد.</string>
+    <string name="language_title">زبان برنامه</string>
+    <string name="section_channels">کانال‌ها و دسترسی</string>
+    <string name="hint_channels">کانال‌ها (با ویرگول جدا شود)</string>
+    <string name="hint_proxy">پروکسی دسترسی (اختیاری) — مثال: socks5://127.0.0.1:1080</string>
+    <string name="section_options">تنظیمات جستجو</string>
+    <string name="btn_start">جستجوی پروکسی</string>
+    <string name="title_results">سریع‌ترین پروکسی‌های کارکرده</string>
+    <string name="btn_copy_top">کپی سریع‌ترین پروکسی‌ها</string>
+    <string name="title_log">گزارش</string>
+    <string name="msg_need_proxy">اجرای این برنامه برای رسیدن به کانال‌ها نیاز به پروکسی یا VPN دارد. یک VPN روشن کنید یا پروکسی دسترسی را در بالا وارد کنید و دوباره تلاش کنید.</string>
+    <string name="msg_searching">در حال جستجو…</string>
+    <string name="msg_no_result">نتیجه‌ای نیامد.</string>
+    <string name="msg_none_found">هیچ پروکسی کارکرده‌ای پیدا نشد. بعداً دوباره تلاش کنید، یا VPN را روشن کنید یا پروکسی دسترسی وارد کنید.</string>
+    <string name="msg_copied">کپی شد.</string>
+    <string name="msg_run_first">اول یک جستجو اجرا کنید.</string>
+    <string name="msg_telegram_missing">تلگرام روی این گوشی پیدا نشد. لینک کپی شد — تلگرام را نصب کنید، بعد آن را آن‌جا بچسبانید.</string>
+    <string name="msg_open_failed">باز نشد. دکمه کپی را امتحان کنید.</string>
+    <string name="msg_error">خطا</string>
+    <string name="tested_summary">تست‌شده: %1$d از %2$d نامزد</string>
+    <string name="btn_telegram">استفاده</string>
+    <string name="btn_copy">کپی</string>
+    <string name="btn_share">اشتراک‌گذاری</string>
+    <string name="ping_format">%1$s · %2$.0f میلی‌ثانیه</string>
+    <string name="channel_format">@%1$s</string>
+    <string name="share_subject">پروکسی تلگرام</string>
+    <string name="clip_label">لینک پروکسی تلگرام</string>
+    <string name="telegram_found">تلگرام پیدا شد</string>
+    <string name="msg_use_hint">VPN را وصل نگه دارید، روی «استفاده» بزنید، صبر کنید تلگرام باز شود، بعد آن‌جا روی اتصال بزنید. اگر صفحه چرخید یعنی VPN قطع است؛ وصلش کنید و دوباره روی «استفاده» بزنید.</string>
+</resources>

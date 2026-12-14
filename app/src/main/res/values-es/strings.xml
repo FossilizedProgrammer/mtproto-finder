@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Buscador de proxy para Telegram</string>
+    <string name="app_subtitle">Busca proxies MTProto de Telegram que funcionan en canales públicos, los prueba de verdad y te da los más rápidos.</string>
+    <string name="language_title">Idioma de la app</string>
+    <string name="section_channels">Canales y acceso</string>
+    <string name="hint_channels">Canales, separados por comas</string>
+    <string name="hint_proxy">Proxy de acceso (opcional) — ej.: socks5://127.0.0.1:1080</string>
+    <string name="section_options">Opciones de búsqueda</string>
+    <string name="btn_start">Buscar proxies</string>
+    <string name="title_results">Proxies funcionales más rápidos</string>
+    <string name="btn_copy_top">Copiar los proxies más rápidos</string>
+    <string name="title_log">Registro</string>
+    <string name="msg_need_proxy">Esta app necesita un proxy o VPN para llegar a los canales. Activa una VPN o introduce un proxy de acceso arriba, y vuelve a intentarlo.</string>
+    <string name="msg_searching">Buscando…</string>
+    <string name="msg_no_result">No llegó ningún resultado.</string>
+    <string name="msg_none_found">No se encontró ningún proxy funcional. Inténtalo más tarde, o enciende una VPN / introduce un proxy de acceso.</string>
+    <string name="msg_copied">Copiado.</string>
+    <string name="msg_run_first">Ejecuta primero una búsqueda.</string>
+    <string name="msg_telegram_missing">No se encontró Telegram en este teléfono. El enlace se copió: instala Telegram y pégalo ahí.</string>
+    <string name="msg_open_failed">No se pudo abrir este enlace. Prueba el botón Copiar.</string>
+    <string name="msg_error">Error</string>
+    <string name="tested_summary">Probados: %1$d de %2$d candidatos</string>
+    <string name="btn_telegram">Usar</string>
+    <string name="btn_copy">Copiar</string>
+    <string name="btn_share">Compartir</string>
+    <string name="ping_format">%1$s · %2$.0f ms</string>
+    <string name="channel_format">@%1$s</string>
+    <string name="share_subject">Proxy de Telegram</string>
+    <string name="clip_label">Enlace de proxy de Telegram</string>
+    <string name="telegram_found">Telegram encontrado</string>
+    <string name="msg_use_hint">Mantén la VPN encendida, toca «Usar», espera a que se abra Telegram y allí toca Conectar. Si la página no_para de girar, la VPN está apagada: enciéndela y toca «Usar» otra vez.</string>
+</resources>

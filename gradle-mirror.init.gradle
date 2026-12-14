@@ -1,0 +1,16 @@
+// Optional Gradle init script for networks where dl.google.com is unreachable
+// (or the proxy in ~/.gradle/gradle.properties is down).
+//
+// Usage:
+//   ./gradlew -I gradle-mirror.init.gradle assembleDebug
+//
+// It only prepends Aliyun's mirrors of Google Maven / Maven Central to the
+// repositories declared in settings.gradle.kts; it does not change the build.
+settingsEvaluated { s ->
+    def addMirrors = { handler ->
+        handler.maven { url 'https://maven.aliyun.com/repository/google' }
+        handler.maven { url 'https://maven.aliyun.com/repository/central' }
+    }
+    addMirrors(s.pluginManagement.repositories)
+    addMirrors(s.dependencyResolutionManagement.repositories)
+}

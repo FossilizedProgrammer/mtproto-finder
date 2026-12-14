@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Поиск прокси для Telegram</string>
+    <string name="app_subtitle">Находит рабочие MTProto-прокси для Telegram в открытых каналах, реально их проверяет и отдаёт самые быстрые.</string>
+    <string name="language_title">Язык приложения</string>
+    <string name="section_channels">Каналы и доступ</string>
+    <string name="hint_channels">Каналы, через запятую</string>
+    <string name="hint_proxy">Прокси доступа (необязательно) — например: socks5://127.0.0.1:1080</string>
+    <string name="section_options">Параметры поиска</string>
+    <string name="btn_start">Найти прокси</string>
+    <string name="title_results">Самые быстрые рабочие прокси</string>
+    <string name="btn_copy_top">Копировать самые быстрые</string>
+    <string name="title_log">Журнал</string>
+    <string name="msg_need_proxy">Для доступа к каналам этому приложению нужен прокси или VPN. Включите VPN или введите прокси доступа выше и попробуйте ещё раз.</string>
+    <string name="msg_searching">Ищем…</string>
+    <string name="msg_no_result">Результат не пришёл.</string>
+    <string name="msg_none_found">Рабочий прокси не найден. Попробуйте позже или включите VPN / введите прокси доступа.</string>
+    <string name="msg_copied">Скопировано.</string>
+    <string name="msg_run_first">Сначала запустите поиск.</string>
+    <string name="msg_telegram_missing">Telegram не найден на этом телефоне. Ссылка скопирована — установите Telegram и вставьте её туда.</string>
+    <string name="msg_open_failed">Не удалось открыть ссылку. Попробуйте кнопку копирования.</string>
+    <string name="msg_error">Ошибка</string>
+    <string name="tested_summary">Проверено: %1$d из %2$d кандидатов</string>
+    <string name="btn_telegram">Применить</string>
+    <string name="btn_copy">Копировать</string>
+    <string name="btn_share">Поделиться</string>
+    <string name="ping_format">%1$s · %2$.0f мс</string>
+    <string name="channel_format">@%1$s</string>
+    <string name="share_subject">Прокси для Telegram</string>
+    <string name="clip_label">Ссылка на прокси Telegram</string>
+    <string name="telegram_found">Telegram найден</string>
+    <string name="msg_use_hint">Не отключайте VPN: нажмите «Применить», дождитесь Telegram и там нажмите «Подключить». Если экран крутится — VPN выключен, включите его и нажмите ещё раз.</string>
+</resources>
