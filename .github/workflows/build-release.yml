@@ -38,6 +38,7 @@ jobs:
         working-directory: finderlib
         run: |
           go mod download
+          go tool gomobile init
           mkdir -p ../app/libs
           go tool gomobile bind -target=android -androidapi 21 \
             -o ../app/libs/finderlib.aar .
