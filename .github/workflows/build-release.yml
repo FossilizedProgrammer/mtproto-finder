@@ -57,12 +57,7 @@ jobs:
           if [ -n "$KEYSTORE_BASE64" ]; then
             mkdir -p keystore
             echo "$KEYSTORE_BASE64" | base64 -d > keystore/release.jks
-            cat > keystore.properties <<EOF
-            storeFile=keystore/release.jks
-            storePassword=${{ secrets.KEYSTORE_PASSWORD }}
-            keyAlias=${{ secrets.KEY_ALIAS }}
-            keyPassword=${{ secrets.KEY_PASSWORD }}
-            EOF
+            printf 'storeFile=keystore/release.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "${{ secrets.KEYSTORE_PASSWORD }}" "${{ secrets.KEY_ALIAS }}" "${{ secrets.KEY_PASSWORD }}" > keystore.properties
           else
             echo "No signing secrets set; generating a CI keystore (installs will not update signed builds)."
             mkdir -p keystore
@@ -71,12 +66,7 @@ jobs:
               -alias mtprotofinder -keyalg RSA -keysize 2048 -validity 10000 \
               -storepass mtprotofinder -keypass mtprotofinder \
               -dname "CN=MTProto Finder, OU=Android, O=MTProtoFinder, C=IR"
-            cat > keystore.properties <<EOF
-            storeFile=keystore/release.jks
-            storePassword=mtprotofinder
-            keyAlias=mtprotofinder
-            keyPassword=mtprotofinder
-            EOF
+            printf 'storeFile=keystore/release.jks\nstorePassword=mtprotofinder\nkeyAlias=mtprotofinder\nkeyPassword=mtprotofinder\n' > keystore.properties
           fi
           VERSION=$(sed -n 's/.*versionName *= *"\([^"]*\)".*/\1/p' app/build.gradle.kts | head -1)
           mkdir -p dist
