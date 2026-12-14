@@ -38,9 +38,12 @@ jobs:
         working-directory: finderlib
         run: |
           go mod download
-          go tool gomobile init
-          mkdir -p ../app/libs
-          go tool gomobile bind -target=android -androidapi 21 \
+          mkdir -p ../app/libs "$RUNNER_TEMP/gobin"
+          go build -o "$RUNNER_TEMP/gobin/gomobile" golang.org/x/mobile/cmd/gomobile
+          go build -o "$RUNNER_TEMP/gobin/gobind" golang.org/x/mobile/cmd/gobind
+          export PATH="$RUNNER_TEMP/gobin:$PATH" GOPATH="$RUNNER_TEMP/gopath"
+          mkdir -p "$GOPATH"
+          gomobile bind -target=android -androidapi 21 \
             -o ../app/libs/finderlib.aar .
           ls -lh ../app/libs/
 
