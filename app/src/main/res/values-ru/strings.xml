@@ -30,4 +30,27 @@
     <string name="clip_label">Ссылка на прокси Telegram</string>
     <string name="telegram_found">Telegram найден</string>
     <string name="msg_use_hint">Не отключайте VPN: нажмите «Применить», дождитесь Telegram и там нажмите «Подключить». Если экран крутится — VPN выключен, включите его и нажмите ещё раз.</string>
+    <string name="btn_donate">Поддержать проект</string>
+    <string name="donate_title">Поддержать MTProto Finder</string>
+    <string name="donate_back">Назад</string>
+    <string name="donate_intro">Это приложение бесплатное. Если оно вам помогло, небольшое пожертвование сохранит его живым и актуальным. Любая сумма приветствуется; платы нет, ничего не закрыто.</string>
+    <string name="donate_card_title">Перевод картой</string>
+    <string name="donate_iban_title">IBAN</string>
+    <string name="donate_ton_title">Кошелёк TON</string>
+    <string name="donate_tron_title">Кошелёк TRON</string>
+    <string name="donate_telegram_title">Telegram</string>
+    <string name="donate_copy">Копировать</string>
+    <string name="donate_copy_hint">При копировании пробелы убираются, чтобы можно было сразу вставить в банковское приложение.</string>
+    <string name="donate_open_telegram">Открыть в Telegram</string>
+    <string name="donate_telegram_hint">Напишите мне туда, если хотите сначала договориться о переводе.</string>
+    <string name="donate_open_failed">Telegram не найден. Скопируйте имя пользователя.</string>
+    <string name="donate_not_set">Реквизиты для пожертвований ещё не заданы. Загляните позже.</string>
+    <string name="donate_thanks_title">Спасибо</string>
+    <string name="donate_thanks">Спасибо, что пользуетесь этим приложением и поддерживаете его разработку.</string>
+    <string name="donate_thanks2">Спасибо за любую финансовую поддержку, даже за небольшие суммы.</string>
+    <string name="donate_qr">QR-код с адресом Monero</string>
+    <string name="donate_address_label">Адрес Monero (XMR)</string>
+    <string name="donate_copy2">Копировать адрес</string>
+    <string name="donate_copied2">Адрес скопирован</string>
+    <string name="donate_hint2">Отсканируйте код или скопируйте адрес, чтобы отправить XMR.</string>
 </resources>

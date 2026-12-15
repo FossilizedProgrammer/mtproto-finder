@@ -40,6 +40,7 @@ import java.util.Locale
 class MainActivity : AppCompatActivity() {
 
     private lateinit var btnLanguage: Button
+    private lateinit var btnDonate: TextView
     private lateinit var telegramDot: View
     private lateinit var tvTelegramStatus: TextView
     private lateinit var editChannels: EditText
@@ -61,6 +62,7 @@ class MainActivity : AppCompatActivity() {
         setContentView(R.layout.activity_main)
 
         btnLanguage = findViewById(R.id.btnLanguage)
+        btnDonate = findViewById(R.id.btnDonate)
         telegramDot = findViewById(R.id.telegramDot)
         tvTelegramStatus = findViewById(R.id.tvTelegramStatus)
         editChannels = findViewById(R.id.editChannels)
@@ -76,6 +78,9 @@ class MainActivity : AppCompatActivity() {
         btnLanguage.setOnClickListener { showLanguagePicker() }
         btnStart.setOnClickListener { startFinder() }
         btnCopyTop.setOnClickListener { copyTop() }
+        btnDonate.setOnClickListener {
+            startActivity(Intent(this, DonateActivity::class.java))
+        }
 
         updateTelegramStatus()
         handleSharedText(intent)

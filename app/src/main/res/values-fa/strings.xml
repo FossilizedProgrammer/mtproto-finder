@@ -30,4 +30,27 @@
     <string name="clip_label">لینک پروکسی تلگرام</string>
     <string name="telegram_found">تلگرام پیدا شد</string>
     <string name="msg_use_hint">VPN را وصل نگه دارید، روی «استفاده» بزنید، صبر کنید تلگرام باز شود، بعد آن‌جا روی اتصال بزنید. اگر صفحه چرخید یعنی VPN قطع است؛ وصلش کنید و دوباره روی «استفاده» بزنید.</string>
+    <string name="btn_donate">حمایت از پروژه</string>
+    <string name="donate_title">حمایت از یابنده پروکسی تلگرام</string>
+    <string name="donate_back">بازگشت</string>
+    <string name="donate_intro">این برنامه رایگان است. اگر به شما کمک کرده، یک دونیت کوچک آن را زنده و به‌روز نگه می‌دارد. هر مبلغی خوش‌آمد است؛ هزینه‌ای نیست و چیزی قفل نمی‌شود.</string>
+    <string name="donate_card_title">انتقال کارتی</string>
+    <string name="donate_iban_title">شبا (IBAN)</string>
+    <string name="donate_ton_title">کیف پول TON</string>
+    <string name="donate_tron_title">کیف پول TRON</string>
+    <string name="donate_telegram_title">تلگرام</string>
+    <string name="donate_copy">کپی</string>
+    <string name="donate_copy_hint">وقتی کپی می‌شود فاصله‌ها حذف می‌شوند تا مستقیم در برنامه بانکی بچسبانید.</string>
+    <string name="donate_open_telegram">باز کردن در تلگرام</string>
+    <string name="donate_telegram_hint">اگر ترجیح می‌دهید اول هماهنگ کنید، آن‌جا پیام بدهید.</string>
+    <string name="donate_open_failed">تلگرام پیدا نشد. نام کاربری را کپی کنید.</string>
+    <string name="donate_not_set">اطلاعات دونیت هنوز تنظیم نشده است. بعداً دوباره نگاه کنید.</string>
+    <string name="donate_thanks_title">سپاس</string>
+    <string name="donate_thanks">از این‌که از این برنامه استفاده می‌کنید و از توسعه آن حمایت می‌کنید، سپاسگزارم.</string>
+    <string name="donate_thanks2">برای هر مقدار حمایت مالی حتی مبالغ کم سپاسگذارم</string>
+    <string name="donate_qr">کد QR حاوی آدرس مونرو</string>
+    <string name="donate_address_label">آدرس مونرو (XMR)</string>
+    <string name="donate_copy2">کپی آدرس</string>
+    <string name="donate_copied2">آدرس کپی شد</string>
+    <string name="donate_hint2">کد را اسکن کنید یا آدرس را کپی کنید تا XMR بفرستید.</string>
 </resources>

@@ -30,4 +30,27 @@
     <string name="clip_label">Telegram proxy link</string>
     <string name="telegram_found">Telegram found</string>
     <string name="msg_use_hint">Keep your VPN ON, tap Use, wait for Telegram, then tap Connect there. If the page keeps spinning, the VPN is off — turn it on and tap Use again.</string>
+    <string name="btn_donate">Support the project</string>
+    <string name="donate_title">Support MTProto Finder</string>
+    <string name="donate_back">Back</string>
+    <string name="donate_intro">This app is free. If it helps you, a small donation keeps it alive and up to date. Any amount is welcome; there is no fee and no lock.</string>
+    <string name="donate_card_title">Card transfer</string>
+    <string name="donate_iban_title">IBAN</string>
+    <string name="donate_ton_title">TON wallet</string>
+    <string name="donate_tron_title">TRON wallet</string>
+    <string name="donate_telegram_title">Telegram</string>
+    <string name="donate_copy">Copy</string>
+    <string name="donate_copy_hint">Spaces are removed when copied, so you can paste it straight into your banking app.</string>
+    <string name="donate_open_telegram">Open in Telegram</string>
+    <string name="donate_telegram_hint">Message me there if you prefer to arrange the transfer first.</string>
+    <string name="donate_open_failed">Telegram was not found. Copy the username instead.</string>
+    <string name="donate_not_set">Donation details are not set yet. Please check back later.</string>
+    <string name="donate_thanks_title">Thank you</string>
+    <string name="donate_thanks">Thank you for using this app and for supporting its development.</string>
+    <string name="donate_thanks2">Thank you for any financial support, even small amounts.</string>
+    <string name="donate_qr">QR code with the Monero address</string>
+    <string name="donate_address_label">Monero address (XMR)</string>
+    <string name="donate_copy2">Copy address</string>
+    <string name="donate_copied2">Address copied to clipboard</string>
+    <string name="donate_hint2">Scan the code or copy the address to send XMR.</string>
 </resources>

@@ -30,4 +30,27 @@
     <string name="clip_label">Telegram 代理链接</string>
     <string name="telegram_found">已找到 Telegram</string>
     <string name="msg_use_hint">请保持 VPN 开启，点“使用”，等 Telegram 打开后在里面点连接。如果页面一直转圈，说明 VPN 已断开——请重新开启 VPN 再点一次“使用”。</string>
+    <string name="btn_donate">支持项目</string>
+    <string name="donate_title">支持 Telegram 代理查找器</string>
+    <string name="donate_back">返回</string>
+    <string name="donate_intro">此应用免费。如果它对你有帮助，一笔小额捐赠能让它保持活力并持续更新。金额不限；没有费用，也没有锁定功能。</string>
+    <string name="donate_card_title">银行卡转账</string>
+    <string name="donate_iban_title">IBAN</string>
+    <string name="donate_ton_title">TON 钱包</string>
+    <string name="donate_tron_title">TRON 钱包</string>
+    <string name="donate_telegram_title">Telegram</string>
+    <string name="donate_copy">复制</string>
+    <string name="donate_copy_hint">复制时会自动去掉空格，可直接粘贴到银行应用中。</string>
+    <string name="donate_open_telegram">在 Telegram 中打开</string>
+    <string name="donate_telegram_hint">如果想先商量转账，可以在那里给我留言。</string>
+    <string name="donate_open_failed">未找到 Telegram。请改用复制用户名。</string>
+    <string name="donate_not_set">捐赠信息尚未设置。请稍后再看。</string>
+    <string name="donate_thanks_title">谢谢</string>
+    <string name="donate_thanks">感谢你使用这款应用并支持其开发。</string>
+    <string name="donate_thanks2">感谢您的任何资金支持，即使金额很小。</string>
+    <string name="donate_qr">包含门罗币地址的二维码</string>
+    <string name="donate_address_label">门罗币地址（XMR）</string>
+    <string name="donate_copy2">复制地址</string>
+    <string name="donate_copied2">地址已复制</string>
+    <string name="donate_hint2">扫描二维码或复制地址即可发送 XMR。</string>
 </resources>

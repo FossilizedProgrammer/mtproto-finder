@@ -199,5 +199,21 @@
             android:maxLines="30"
             android:textAppearance="?attr/textAppearanceBodySmall" />
 
+        <!-- Donate entry, in the dark card style of multicore-vpn -->
+        <TextView
+            android:id="@+id/btnDonate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/donate_card_bg"
+            android:gravity="center"
+            android:paddingStart="18dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="18dp"
+            android:paddingBottom="14dp"
+            android:text="@string/btn_donate"
+            android:textColor="#F2F6FF"
+            android:textAppearance="?attr/textAppearanceTitleSmall" />
+
     </LinearLayout>
 </ScrollView>

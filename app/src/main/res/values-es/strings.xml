@@ -30,4 +30,27 @@
     <string name="clip_label">Enlace de proxy de Telegram</string>
     <string name="telegram_found">Telegram encontrado</string>
     <string name="msg_use_hint">Mantén la VPN encendida, toca «Usar», espera a que se abra Telegram y allí toca Conectar. Si la página no_para de girar, la VPN está apagada: enciéndela y toca «Usar» otra vez.</string>
+    <string name="btn_donate">Apoyar el proyecto</string>
+    <string name="donate_title">Apoya a MTProto Finder</string>
+    <string name="donate_back">Atrás</string>
+    <string name="donate_intro">Esta app es gratis. Si te ayuda, una pequeña donación la mantiene viva y actualizada. Cualquier cantidad es bienvenida; no hay pago ni nada bloqueado.</string>
+    <string name="donate_card_title">Transferencia con tarjeta</string>
+    <string name="donate_iban_title">IBAN</string>
+    <string name="donate_ton_title">Billetera TON</string>
+    <string name="donate_tron_title">Billetera TRON</string>
+    <string name="donate_telegram_title">Telegram</string>
+    <string name="donate_copy">Copiar</string>
+    <string name="donate_copy_hint">Al copiar se quitan los espacios, para pegarlo directo en tu app bancaria.</string>
+    <string name="donate_open_telegram">Abrir en Telegram</string>
+    <string name="donate_telegram_hint">Escríbeme ahí si prefieres acordar primero la transferencia.</string>
+    <string name="donate_open_failed">No se encontró Telegram. Copia el nombre de usuario.</string>
+    <string name="donate_not_set">Los datos de donación aún no están configurados. Vuelve más tarde.</string>
+    <string name="donate_thanks_title">Gracias</string>
+    <string name="donate_thanks">Gracias por usar esta app y apoyar su desarrollo.</string>
+    <string name="donate_thanks2">Gracias por cualquier apoyo financiero, incluso por cantidades pequeñas.</string>
+    <string name="donate_qr">Código QR con la dirección Monero</string>
+    <string name="donate_address_label">Dirección Monero (XMR)</string>
+    <string name="donate_copy2">Copiar dirección</string>
+    <string name="donate_copied2">Dirección copiada</string>
+    <string name="donate_hint2">Escanea el código o copia la dirección para enviar XMR.</string>
 </resources>
